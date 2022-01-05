@@ -5,7 +5,7 @@ Katere prakse cilja BAI06 so podprte s storitvijo GitHub in v kolikšni meri so 
 * **BAI06.03** Track and report change status.
 * **BAI06.04** Close and document the changes.
 
-
+Orodja, kot so GitLab in GitHub omogočajo ravno to, kar je BAI 06. Te 4 alienje so praktično v celoti podprte.
 
 Katere metrike cilja BAI06 so na storitvi GitHub podprte samodejno?
 * Number and age of backlogged change requests
