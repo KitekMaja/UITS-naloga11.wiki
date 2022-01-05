@@ -1,6 +1,6 @@
 ***
-## sbdakbs
-**##KAJ JE SUPPORTIT**
+
+**## KAJ JE SUPPORTIT**
 SupportIT je spletna aplikacija, ki zaposlenim na help desku pomaga pri beleženju in spremljanju napak, ki jih prijavijo uporabniki. Aplikacija omogoča avtomatizacijo rutinskih del, s pomočjo česar se lahko vaša ekipa lažje osredotoči na pogovore s strankami in oddaljeno pomoč, kar vam dovoljuje da sodelujete z vašo ekipo in strankami s katerekoli lokacije, brez da ima to vpliv na stranke ali ekipo. 
 
 ***
