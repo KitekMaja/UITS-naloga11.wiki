@@ -15,3 +15,5 @@ assessments
 * Number of review errors found in the documentation
 * Percent of user documentation and procedures updates performed in
 a timely manner
+
+Naštetih je nekaj predlogov metrik vzetih iz COBIT-a, ki so pravzaprav direktno ali indirektno podprte na GitHubu. Hkrati je treba povedati, da (skoraj) identične zadeve nudi tudi GitLab. To pomeni, da sta za COBIT BAI 06 ti dve orodji odlični. Seveda pa obstajajo tudi druga. 
